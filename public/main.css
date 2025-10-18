@@ -1,0 +1,120 @@
+@font-face {
+    font-family: 'Caveat';
+    src: url('font/Caveat-Bold.woff2') format('woff2'),
+        url('font/Caveat-Bold.woff') format('woff');
+    font-weight: bold;
+    font-style: normal;
+    font-display: swap;
+}
+
+@font-face {
+    font-family: 'Caveat';
+    src: url('font/Caveat-Medium.woff2') format('woff2'),
+        url('font/Caveat-Medium.woff') format('woff');
+    font-weight: 500;
+    font-style: normal;
+    font-display: swap;
+}
+
+
+@keyframes fadeIn {
+    from {
+        opacity: 0;
+    }
+    to {
+        opacity: 1;
+    }
+}
+
+body {
+    font-family: 'Caveat', cursive;
+    font-weight: 500;
+    font-size: 1.5rem;
+    background-color: #fff9ef;
+    color: #333;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    height: '100%';
+    margin: 0;
+}
+
+main {
+    max-width: 650px;
+    display: flex;
+    flex-direction: column;
+    padding: 0.5rem 1rem;
+    animation: fadeIn 1.2s ease-in;
+}
+
+main p, ul {
+    margin-top: 8px;
+    margin-bottom: 8px;
+}
+
+ul {
+    list-style: circle;
+}
+
+h1 {
+    font-size: 2rem;
+    margin-bottom: 0.5rem;
+    color: #444;
+    text-align: center;
+    font-weight: bold;
+}
+
+.languages {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 2rem;
+}
+
+.lang-card {
+    text-decoration: none;
+    color: inherit;
+    transition: transform 0.2s ease;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.lang-card img {
+    width: 100px;
+    height: 60px;
+    border-radius: 12px;
+    box-shadow: 0 2px 6px rgba(0,0,0,0.15);
+    margin-bottom: 0.5rem;
+}
+
+.lang-card span {
+    font-size: 1.5rem;
+}
+
+.lang-card:hover {
+    transform: translateY(-5px);
+}
+
+.bold {
+    font-weight: bold;
+}
+
+.language-switch {
+    text-align: center;
+    margin-top: 1.5rem;
+    font-size: 1.3rem;
+}
+
+.language-switch a {
+    text-decoration: none;
+    color: #555;
+    margin: 0 0.5rem;
+    transition: color 0.2s ease;
+}
+
+.language-switch a:hover {
+    color: #000;
+}
